@@ -5,6 +5,17 @@
   * 3 - Transport layer
   * 4 - Application layer
 
+```
+                        +---------------------+
+                        |     higher-level    |
+                        +---------------------+
+                        |        TCP          |
+                        +---------------------+
+                        |  internet protocol  |
+                        +---------------------+
+                        |communication network|
+                        +---------------------+```
+
 ## Basic shit
 * [DNS basics](https://github.com/mrlamar/basics/wiki/2-%E2%80%90-Binary-basics)
 * [Binary basics](https://github.com/mrlamar/basics/wiki/2-%E2%80%90-Binary-basics)
