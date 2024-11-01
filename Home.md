@@ -14,9 +14,9 @@
 * old school nomenclature:
 ```
       +---------------------+     +----------------------------+
-      |     higher-level    |     | Layer 4: Application layer |
+      |     higher-level    |     | Layer 4: Application layer | <-- HTTP/HTTPS/SSH/...
       +---------------------+     +----------------------------+
-      |        TCP          |     | Layer 3: Transport layer   |
+      |        TCP          |     | Layer 3: Transport layer   | <-- TCP/UDP/...
       +---------------------+     +----------------------------+
       |  internet protocol  |     | Layer 2: IP layer          |
       +---------------------+     +----------------------------+
