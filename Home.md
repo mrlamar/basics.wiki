@@ -26,6 +26,9 @@
 * current:
 ![image](https://github.com/mrlamar/basics/blob/main/stack.jpg)
 
+* Encapsulation
+![image](https://github.com/mrlamar/basics/blob/main/encapsulation.png)
+
 ## Basic shit
 * [DNS basics](https://github.com/mrlamar/basics/wiki/2-%E2%80%90-Binary-basics)
 * [Binary basics](https://github.com/mrlamar/basics/wiki/2-%E2%80%90-Binary-basics)
