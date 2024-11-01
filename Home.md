@@ -6,5 +6,5 @@
     4. Application layer
 
 Basic shit
-* [DNS high level](https://github.com/mrlamar/basics/wiki/2-%E2%80%90-Binary-basics)
-* [Binary](https://github.com/mrlamar/basics/wiki/2-%E2%80%90-Binary-basics)
+* [DNS basics](https://github.com/mrlamar/basics/wiki/2-%E2%80%90-Binary-basics)
+* [Binary basics](https://github.com/mrlamar/basics/wiki/2-%E2%80%90-Binary-basics)
