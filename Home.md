@@ -18,7 +18,7 @@
       +---------------------+     +----------------------------+
       |        TCP          |     | Layer 3: Transport layer   | <-- TCP/UDP/...
       +---------------------+     +----------------------------+
-      |  internet protocol  |     | Layer 2: IP layer          |
+      |  internet protocol  |     | Layer 2: IP layer          | <-- routing
       +---------------------+     +----------------------------+
       |communication network|     | Layer 1: Link layer        |
       +---------------------+     +----------------------------+
