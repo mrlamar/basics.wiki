@@ -1,3 +1,9 @@
+## RFC's
+* Request for Comments
+* Intentionally high-level
+* Canonical source
+* The implementation is coded from these specifications
+
 ## The 4-Layer Model
 * [RFC-1122](https://www.rfc-editor.org/rfc/rfc1122)
 * [RFC-793](https://www.rfc-editor.org/rfc/rfc793)
