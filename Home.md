@@ -12,5 +12,5 @@
 
 ***
 
-* https://www.rfc-editor.org/rfc/rfc1180
-* https://www.rfc-editor.org/rfc/rfc9293
+* https://www.rfc-editor.org/rfc/rfc1180.txt
+* https://www.rfc-editor.org/rfc/rfc9293.txt
