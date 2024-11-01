@@ -21,7 +21,8 @@
       |communication network|     | Layer 1: Link layer        |
       +---------------------+     +----------------------------+
 ```
-[IP stack](https://github.com/mrlamar/basics/wiki/stack.jpg)
+
+![image](https://github.com/mrlamar/basics/blob/main/stack.jpg)
 
 ## Basic shit
 * [DNS basics](https://github.com/mrlamar/basics/wiki/2-%E2%80%90-Binary-basics)
