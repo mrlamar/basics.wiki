@@ -1,6 +1,6 @@
 ## The 4-Layer Model
-* [RFC-1122](https://www.rfc-editor.org/rfc/rfc1122.txt)
-* [RFC-793](https://www.rfc-editor.org/rfc/rfc793.txt)
+* [RFC-1122](https://www.rfc-editor.org/rfc/rfc1122)
+* [RFC-793](https://www.rfc-editor.org/rfc/rfc793)
 
 
 ```
@@ -23,5 +23,5 @@
 
 ***
 
-* https://www.rfc-editor.org/rfc/rfc1180.txt
-* https://www.rfc-editor.org/rfc/rfc9293.txt
+* https://www.rfc-editor.org/rfc/rfc1180
+* https://www.rfc-editor.org/rfc/rfc9293
