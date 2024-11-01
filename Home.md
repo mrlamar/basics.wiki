@@ -23,7 +23,7 @@
       |communication network|     | Layer 1: Link layer        |
       +---------------------+     +----------------------------+
 ```
-* current:
+* current 7-layer model you'll see on all the CompTIA etc exams:
 ![image](https://github.com/mrlamar/basics/blob/main/stack.jpg)
 
 * Encapsulation
