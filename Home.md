@@ -3,6 +3,7 @@
 * Intentionally high-level
 * Canonical source
 * The implementation is coded from these specifications
+* RFC's are agnostic in terms of programming language
 
 ## The 4-Layer Model
 * [RFC-1122](https://www.rfc-editor.org/rfc/rfc1122)
