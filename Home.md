@@ -5,7 +5,7 @@
 * The implementation is coded from these specifications
 * RFC's are agnostic in terms of programming language
 
-## The 4-Layer Model
+## The Stack: 4-Layer Model
 * [RFC-1122](https://www.rfc-editor.org/rfc/rfc1122)
 * [RFC-793](https://www.rfc-editor.org/rfc/rfc793)
 
