@@ -1,5 +1,5 @@
 ## The 4-Layer Model
-* https://www.rfc-editor.org/rfc/rfc1122
+* [RFC-1122](https://www.rfc-editor.org/rfc/rfc1122)
   * Communication protocol layers
     1. Link layer
     2. IP layer
