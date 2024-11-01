@@ -9,7 +9,7 @@
 * [RFC-1122](https://www.rfc-editor.org/rfc/rfc1122)
 * [RFC-793](https://www.rfc-editor.org/rfc/rfc793)
 
-
+* old school nomenclature:
 ```
       +---------------------+     +----------------------------+
       |     higher-level    |     | Layer 4: Application layer |
@@ -21,7 +21,7 @@
       |communication network|     | Layer 1: Link layer        |
       +---------------------+     +----------------------------+
 ```
-
+* current:
 ![image](https://github.com/mrlamar/basics/blob/main/stack.jpg)
 
 ## Basic shit
