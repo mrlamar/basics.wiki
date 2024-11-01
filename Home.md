@@ -4,6 +4,8 @@
 * Canonical source
 * The implementation is coded from these specifications
 * RFC's are agnostic in terms of programming language
+* https://www.rfc-editor.org/rfc/rfc1180
+* https://www.rfc-editor.org/rfc/rfc9293
 
 ## The Stack: 4-Layer Model
 * [RFC-1122](https://www.rfc-editor.org/rfc/rfc1122)
@@ -31,5 +33,3 @@
 
 ***
 
-* https://www.rfc-editor.org/rfc/rfc1180
-* https://www.rfc-editor.org/rfc/rfc9293
