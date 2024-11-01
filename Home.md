@@ -1,20 +1,18 @@
 ## The 4-Layer Model
-* [RFC-1122](https://www.rfc-editor.org/rfc/rfc1122)
-  * 1 - Link layer
-  * 2 - IP layer
-  * 3 - Transport layer
-  * 4 - Application layer
+* [RFC-1122](https://www.rfc-editor.org/rfc/rfc1122.txt)
+* [RFC-793](https://www.rfc-editor.org/rfc/rfc793.txt)
+
 
 ```
-                        +---------------------+
-                        |     higher-level    |
-                        +---------------------+
-                        |        TCP          |
-                        +---------------------+
-                        |  internet protocol  |
-                        +---------------------+
-                        |communication network|
-                        +---------------------+
+      +---------------------+     +----------------------------+
+      |     higher-level    |     | Layer 4: Application layer |
+      +---------------------+     +----------------------------+
+      |        TCP          |     | Layer 3: Transport layer   |
+      +---------------------+     +----------------------------+
+      |  internet protocol  |     | Layer 2: IP layer          |
+      +---------------------+     +----------------------------+
+      |communication network|     | Layer 1: Link layer        |
+      +---------------------+     +----------------------------+
 ```
 
 
