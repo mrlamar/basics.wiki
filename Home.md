@@ -8,3 +8,9 @@
 ## Basic shit
 * [DNS basics](https://github.com/mrlamar/basics/wiki/2-%E2%80%90-Binary-basics)
 * [Binary basics](https://github.com/mrlamar/basics/wiki/2-%E2%80%90-Binary-basics)
+
+
+***
+
+* https://www.rfc-editor.org/rfc/rfc1180
+* https://www.rfc-editor.org/rfc/rfc9293
