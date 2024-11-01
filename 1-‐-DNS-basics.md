@@ -3,3 +3,5 @@
   * IPv4 IP addressed are 32-bit values
 * humans prefer using host names (www.google.com)
 * DNS converts hostnames to IP addresses (and vice-versa)
+
+![image](https://github.com/mrlamar/basics/blob/main/basics-DNS-1.png)
