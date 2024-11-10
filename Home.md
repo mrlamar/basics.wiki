@@ -1,3 +1,6 @@
+## ICMP
+* `$ ping <IP_ADDR>`
+
 ## The Stack: 4-Layer Model
 * Briefly go over this, come back to it in more detail later
 * [RFC-1122](https://www.rfc-editor.org/rfc/rfc1122)
