@@ -3,7 +3,8 @@
 * unique identifier assigned to a network interface controller (NIC)
 * used in ethernet, wi-fi, bluetooth
 * exists in the Data Link Layer of the OSI model
-* represented as 6 groups of two hexadecimal digits typically separated by colons or hyphen
+* 48-bits,repped as (6) groups of two hexadecimal digits typically separated by colons or hyphen
+* example: `b5:c0:ca:b3:8d:45`
 * MAC addresses are primarily assigned by device manufacturers
 * referred to as burned-in address, Ethernet address, hardware address or physical address
 * note some manufacturers allow you to change the MAC addr
