@@ -1,5 +1,14 @@
 ## MAC address
-* **M**edia **A**ccess **C**ontrol address)
+* **M**edia **A**ccess **C**ontrol address
+* unique identifier assigned to a network interface controller (NIC)
+* used in ethernet, wi-fi, bluetooth
+* exists in the Data Link Layer of the OSI model
+* represented as 6 groups of two hexadecimal digits typically separated by colons or hyphen
+* MAC addresses are primarily assigned by device manufacturers
+* referred to as burned-in address, Ethernet address, hardware address or physical address
+* note some manufacturers allow you to change the MAC addr
+* for NICs with multiple interfaces, each interface will have it's own MAC addr
+* nodes on a network (LAN) must have unique MACs, NICs on 2 different networks can have the same MAC with no issue
 
 ## ARP
 * 
