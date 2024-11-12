@@ -1,3 +1,6 @@
+## Serial shit
+* https://resources.opengear.com/cm/manuals/23.10/Content/Installation.htm
+
 ## MAC address
 * **M**edia **A**ccess **C**ontrol address
 * unique identifier assigned to a network interface controller (NIC)
